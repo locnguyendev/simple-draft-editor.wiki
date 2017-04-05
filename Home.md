@@ -1,4 +1,4 @@
-> `import React from 'react';
+import React from 'react';
 import $ from 'jquery';
 import Immutable from 'immutable';
 import { Editor, EditorState, RichUtils, Entity, AtomicBlockUtils, CompositeDecorator, Modifier, DefaultDraftBlockRenderMap } from 'draft-js';
@@ -1047,4 +1047,3 @@ class RichEditor extends Editor {
 }
 
 export default RichEditor;
-`
